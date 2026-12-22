@@ -4,8 +4,8 @@
 
 **WACV 2027**
 
-Jung-Hao Kao<sup>1,3\*</sup>, Jing-En Huang<sup>2,3\*</sup>, Jia-Wei Liao<sup>1,3\*†</sup>, Tzuhsuan Huang<sup>3</sup>,<br>
-Yu-Lun Liu<sup>2</sup>, Cheng-Fu Chou<sup>1</sup>, Jun-Cheng Chen<sup>3‡</sup>
+Jung-Hao Kao<sup>1,3\*</sup>, [Jing-En Huang](https://jing-en-huang.github.io/)<sup>2,3\*</sup>, [Jia-Wei Liao](https://jwliao1209.github.io/)<sup>1,3\*†</sup>, Tzuhsuan Huang<sup>3</sup>,<br>
+[Yu-Lun Liu](https://yulunalexliu.github.io/)<sup>2</sup>, [Cheng-Fu Chou](https://www.csie.ntu.edu.tw/~ccf/)<sup>1</sup>, [Jun-Cheng Chen](https://homepage.citi.sinica.edu.tw/pages/pullpull/index_en.html)<sup>3‡</sup>
 
 <sup>1</sup>National Taiwan University &nbsp; <sup>2</sup>National Yang Ming Chiao Tung University<br>
 <sup>3</sup>Research Center for Information Technology Innovation, Academia Sinica
